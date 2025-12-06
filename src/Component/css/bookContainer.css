@@ -1,0 +1,41 @@
+#shelf {
+  padding: 12px 55px;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.book-row {
+  display: flex;
+  gap: 15px;
+  padding: 15px 10px;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scrollbar-width: thin;
+  justify-content: flex-start;
+  scrollbar-color: #888 #f1f1f1;
+}
+
+.book-row:not(:has(.book-cover:nth-child(8))) {
+  justify-content: center;
+}
+
+.book-row a {
+  display: flex;
+  align-items: center;
+}
+
+.book-cover {
+  width: 120px;
+  height: 160px;
+  cursor: pointer;
+  flex-shrink: 0;
+  border-radius: 4px;
+  box-shadow: 0 20px 8px rgba(0, 0, 0, 0.2);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.book-cover:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}

@@ -1,0 +1,54 @@
+.card {
+  font-family: sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 0 auto;
+  margin-top: 2rem;
+  gap: 0.7rem;
+  padding: 1.5rem;
+  width: 80rem;
+  max-width: 100%;
+  height: 50rem;
+  max-height: 100%;
+  box-shadow: 0 4px 8px 0 rgb(0 0 0 / 25%);
+}
+
+.photo {
+  padding: 2rem 2rem;
+  text-align: justify;
+}
+
+.photo a {
+  cursor: pointer;
+  color: #2f2cdb;
+  margin-top: 20px;
+  display: inline-block;
+}
+
+.selfInfo {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 1rem 1.5rem;
+  width: 100%;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.formLabel {
+  text-align: right;
+  font-weight: 500;
+  color: #333;
+  white-space: nowrap;
+}
+
+.input {
+  padding: 10px 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 16px;
+  width: 300px;
+  max-width: 100%;
+  margin: 0 auto;
+  display: block;
+}
